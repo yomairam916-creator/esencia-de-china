@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang ="es">
+<head>
+   <meta charset ="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Arquitectura — Esencia de China</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+   <h1>Esencia de China</h1>
+   <nav aria-label="Principal">
+    <a href="index.html">Home</a>
+    <div class="menu-desplegable">
+        <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-explorar">Explorar ▾</button>
+        <ul class="submenu" id="submenu-explorar">
+            <li><a href="cdrama.html">C-Drama</a></li>
+            <li><a href="gastronomia.html">Gastronomía</a></li>
+            <li><a href="arquitectura.html" aria-current="page">Arquitectura</a></li>
+        </ul>
+    </div>
+    <a href="sobre.html">Sobre</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+    </header>
+      <main>
+<p class="breadcrumbs"><a href="index.html">Home</a> / Arquitectura</p> <section class="hero-compacto"> <img src="images/arquitectura-poster.jpg" alt="Torre de vigilancia de la Gran Muralla China entre montañas verdes" class="poster poster-arq">
+  <div> <h2>Arquitectura</h2> <p class="subtitulo-cn"><span lang="zh">中国建筑</span> · patrimonio ancestral</p> <p>Palacios, templos y ciudades ancestrales que resumen siglos de cosmología, jerarquía y técnica constructiva china.</p> </div> </section> 
+  
+  <section class="destacadas"><div class="destacadas-grid">
+<div class="card-destacada"><div class="card-img"><img src="images/ciudad-prohibida.jpg" alt="Vista aérea de los techos dorados y las murallas rojas de la Ciudad Prohibida" loading="lazy"><span class="badge badge-dorada">Patrimonio</span></div><h3>Ciudad Prohibida</h3><p class="meta">Pekín · Ming-Qing</p><p>Palacio imperial construido a comienzos del siglo XV, bajo la dinastía Ming. Fue residencia de los emperadores Ming y Qing hasta 1912 y hoy es el Museo del Palacio. Patrimonio de la Humanidad de la UNESCO desde 1987.</p><button type="button" class="ficha-btn" data-ficha="ficha-prohibida">Ver ficha</button></div>
+<div class="card-destacada"><div class="card-img"><img src="images/gran-muralla.jpg" alt="Gran Muralla China entre montañas verdes sobre un mar de nubes" loading="lazy"><span class="badge badge-dorada">Patrimonio</span></div><h3>Gran Muralla</h3><p class="meta">Norte de China · Multi-dinástica</p><p>Sistema de muros, torres de vigilancia y fortalezas levantado y reconstruido durante siglos. Los tramos mejor conservados, como los cercanos a Pekín, son en su mayoría de la dinastía Ming. Patrimonio de la Humanidad desde 1987.</p><button type="button" class="ficha-btn" data-ficha="ficha-muralla">Ver ficha</button></div>
+<div class="card-destacada"><div class="card-img"><img src="images/templo-del-cielo.jpg" alt="Sala de Oración por las Buenas Cosechas, con techos circulares azules y escalinata de mármol" loading="lazy"><span class="badge badge-dorada">Patrimonio</span></div><h3>Templo del Cielo</h3><p class="meta">Pekín · Ming</p><p>Conjunto de templos y altares donde los emperadores hacían ceremonias y oraciones por las buenas cosechas. Su Sala de Oración tiene tres techos circulares de tejas azules. Patrimonio de la Humanidad desde 1998.</p><button type="button" class="ficha-btn" data-ficha="ficha-templo">Ver ficha</button></div>
+</div>
+
+<dialog id="ficha-prohibida" class="ficha" aria-labelledby="ficha-prohibida-titulo">
+  <div class="ficha-contenido">
+    <button type="button" class="ficha-cerrar" aria-label="Cerrar ficha">✕</button>
+    <h2 id="ficha-prohibida-titulo">Ciudad Prohibida</h2>
+    <p class="meta">Pekín · Dinastías Ming y Qing</p>
+    <h3>Qué es</h3>
+    <p>Gran complejo palaciego en el centro de Pekín, construido a comienzos del siglo XV bajo la dinastía Ming. Fue la residencia de los emperadores Ming y Qing hasta 1912, cuando terminó el imperio, y desde 1925 es el Museo del Palacio.</p>
+    <h3>Arquitectura y simbolismo</h3>
+    <p>Sus edificios se organizan sobre un eje norte-sur, con los salones de ceremonias al frente y las residencias imperiales detrás. Los tejados de tejas amarillas estaban reservados al emperador, y el rojo de las murallas y las columnas simboliza la buena fortuna.</p>
+    <h3>Datos clave</h3>
+    <p>Construcción entre 1406 y 1420. Patrimonio de la Humanidad de la UNESCO desde 1987.</p>
+  </div>
+</dialog>
+
+<dialog id="ficha-muralla" class="ficha" aria-labelledby="ficha-muralla-titulo">
+  <div class="ficha-contenido">
+    <button type="button" class="ficha-cerrar" aria-label="Cerrar ficha">✕</button>
+    <h2 id="ficha-muralla-titulo">Gran Muralla</h2>
+    <p class="meta">Norte de China · Varias dinastías</p>
+    <h3>Qué es</h3>
+    <p>Sistema de muros, torres de vigilancia y fortalezas que se levantó y reconstruyó durante siglos para defender la frontera norte de los imperios chinos. No es un solo muro continuo, sino varios tramos de distintas épocas.</p>
+    <h3>Arquitectura y simbolismo</h3>
+    <p>Los tramos mejor conservados, como los cercanos a Pekín, son en su mayoría de la dinastía Ming (1368 a 1644). Combinan muros de ladrillo y piedra, torres de vigilancia y plataformas para enviar señales.</p>
+    <h3>Datos clave</h3>
+    <p>Patrimonio de la Humanidad de la UNESCO desde 1987.</p>
+  </div>
+</dialog>
+
+<dialog id="ficha-templo" class="ficha" aria-labelledby="ficha-templo-titulo">
+  <div class="ficha-contenido">
+    <button type="button" class="ficha-cerrar" aria-label="Cerrar ficha">✕</button>
+    <h2 id="ficha-templo-titulo">Templo del Cielo</h2>
+    <p class="meta">Pekín · Dinastía Ming</p>
+    <h3>Qué es</h3>
+    <p>Conjunto de templos y altares en Pekín donde los emperadores realizaban ceremonias y oraciones por las buenas cosechas. Su construcción terminó en 1420, bajo el emperador Yongle, de la dinastía Ming.</p>
+    <h3>Arquitectura y simbolismo</h3>
+    <p>Su edificio principal, la Sala de Oración por las Buenas Cosechas, es circular y tiene tres techos de tejas azules sobre una base de mármol blanco. El círculo representa el cielo y el cuadrado, la tierra, una idea presente en el diseño del conjunto.</p>
+    <h3>Datos clave</h3>
+    <p>Patrimonio de la Humanidad de la UNESCO desde 1998.</p>
+  </div>
+</dialog>
+</section>
+    </main>
+     <footer>
+  <div class="footer-col">
+    <h3>Esencia de China</h3>
+    <p>Sitio educativo bilingüe sobre C-drama, gastronomía y arquitectura de China.</p>
+  </div>
+  <div class="footer-col">
+    <h4>Explorar</h4>
+    <a href="cdrama.html">C-Drama</a>
+    <a href="gastronomia.html">Gastronomía</a>
+    <a href="arquitectura.html">Arquitectura</a>
+  </div>
+  <div class="footer-col">
+    <h4>Sitio</h4>
+    <a href="sobre.html">Sobre el proyecto</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="creditos.html">Créditos de imágenes</a>
+  </div>
+  <div class="footer-col">
+    <h4>Novedades</h4>
+    <a href="index.html#newsletter">Newsletter</a>
+  </div>
+  <p class="copyright">© 2026 Esencia de China — proyecto educativo.</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

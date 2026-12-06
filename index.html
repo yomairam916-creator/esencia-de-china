@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang ="es">
+<head>
+   <meta charset ="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Inicio — Esencia de China</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Esencia de China</h1>
+    <nav aria-label="Principal">
+    <a href="index.html" aria-current="page">Home</a>
+    <div class="menu-desplegable">
+        <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-explorar">Explorar ▾</button>
+        <ul class="submenu" id="submenu-explorar">
+            <li><a href="cdrama.html">C-Drama</a></li>
+            <li><a href="gastronomia.html">Gastronomía</a></li>
+            <li><a href="arquitectura.html">Arquitectura</a></li>
+        </ul>
+    </div>
+    <a href="sobre.html">Sobre</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+    </header>
+<main>
+        <section class="hero">
+        <div class="saludo-bloque">
+            <p id="saludo" class="saludo" aria-live="polite"></p>
+            <div class="idiomas" role="group" aria-label="Idioma del mensaje de bienvenida">
+                <button type="button" class="idioma-btn" data-idioma="es" aria-pressed="true">Español</button>
+                <button type="button" class="idioma-btn" data-idioma="en" aria-pressed="false">English</button>
+                <button type="button" class="idioma-btn" data-idioma="zh" aria-pressed="false" lang="zh">中文</button>
+            </div>
+        </div>
+        <h2>Esencia de China</h2>
+        <p>C-dramas con contexto cultural, recetas regionales y arquitectura milenaria, en español e inglés. </p>
+        <a href="cdrama.html" class="btn-primario">Explorar C-Drama</a>
+        <a href="gastronomia.html" class="btn-secundario">Ver Gastronomía</a>
+    </section>
+
+<section class="slider-seccion">
+    <h2>Galería</h2>
+    <div class="slider" role="region" aria-roledescription="carrusel" aria-label="Galería de imágenes">
+        <div class="slide activa">
+            <img src="images/cdrama-poster.jpg" fetchpriority="high" alt="Mujer con ropa blanca tradicional junto a una linterna de papel y ramas de cerezo">
+            <p class="slide-texto">C-Drama</p>
+        </div>
+        <div class="slide">
+            <img src="images/gastronomia-poster.jpg" loading="lazy" alt="Rollito de primavera abierto con fideos, hierbas y verduras, junto a salsa naranja">
+            <p class="slide-texto">Gastronomía</p>
+        </div>
+        <div class="slide">
+            <img src="images/arquitectura-poster.jpg" loading="lazy" alt="Torre de vigilancia de la Gran Muralla China entre montañas verdes">
+            <p class="slide-texto">Arquitectura</p>
+        </div>
+        <button type="button" class="slider-btn slider-anterior" aria-label="Imagen anterior">‹</button>
+        <button type="button" class="slider-btn slider-siguiente" aria-label="Imagen siguiente">›</button>
+        <button type="button" class="slider-pausa" aria-label="Pausar la presentación automática">Pausar</button>
+        <div class="slider-puntos"></div>
+    </div>
+</section>
+
+<section class="pilares">
+
+    <h2>Nuestros Pilares</h2>
+    <div class="pilares-grid">
+        <div class="card-pilar"><div class="card-img"><img src="images/cdrama-poster.jpg" alt="Mujer con ropa blanca tradicional junto a una linterna de papel y ramas de cerezo" loading="lazy"></div><h3>C-Drama</h3><p>Series y películas con ficha cultural: vestuario, protocolo y arquitectura explicados escena a escena.</p></div>
+        <div class="card-pilar"><div class="card-img"><img src="images/gastronomia-poster.jpg" alt="Rollito de primavera abierto con fideos, hierbas y verduras, junto a salsa naranja" loading="lazy"></div><h3>Gastronomía</h3><p>Recetas regionales con ingredientes, técnica y la historia detrás de cada plato.</p></div>
+        <div class="card-pilar"><div class="card-img"><img src="images/arquitectura-poster.jpg" alt="Torre de vigilancia de la Gran Muralla China entre montañas verdes" loading="lazy"></div><h3>Arquitectura</h3><p>Palacios, templos y ciudades ancestrales, con línea de tiempo y contexto histórico.</p></div>
+    </div>
+</section>
+
+<section class="destacadas"> <h2>Destacadas</h2> <div class="destacadas-grid">
+<div class="card-destacada"><div class="card-img"><img src="images/mapo-tofu.jpg" alt="Cuenco de tofu en salsa oscura con cebollín picado sobre un mantel de fibra" loading="lazy"><span class="badge badge-roja"> Destacada</span></div><h3>Mapo Tofu</h3><p class="meta">Receta · Sichuan</p><p>Tofu en salsa picante de Sichuan con el sabor ma-la: picante y con un cosquilleo en la boca.</p></div>
+<div class="card-destacada"><div class="card-img"><img src="images/ciudad-prohibida.jpg" alt="Vista aérea de los techos dorados y las murallas rojas de la Ciudad Prohibida" loading="lazy"><span class="badge badge-azul"> Cultural</span></div><h3>Ciudad Prohibida (Gùgōng)</h3><p class="meta">Arquitectura · Pekín</p><p>Palacio imperial del siglo XV, organizado sobre un eje norte-sur y con tejados amarillos reservados al emperador.</p></div>
+<div class="card-destacada"><div class="card-img"><img src="images/crouching-tiger.jpg" alt="Personajes de artes marciales con trajes tradicionales sobre un fondo neblinoso" loading="lazy"><span class="badge badge-dorada"> Premiadas</span></div><h3>Crouching Tiger, Hidden Dragon</h3><p class="meta">2000 · Película · Wuxia</p><p>Película de Ang Lee de artes marciales y aventuras en la China de la dinastía Qing.</p></div>
+<div class="card-destacada"><div class="card-img"><img src="images/nirvana-in-fire.jpg" alt="Cartel con personajes en trajes antiguos sobre un fondo de montañas en tinta" loading="lazy"><span class="badge badge-azul"> Cultural</span></div><h3>Nirvana in Fire (<span lang="zh">琅琊榜</span>)</h3><p class="meta">2015 · Histórico / Intriga</p><p>Intriga política en una corte ficticia: un estratega vuelve a la capital con otra identidad para limpiar el nombre de su familia.</p></div>
+<div class="card-destacada"><div class="card-img"><img src="images/a-bite-of-china.jpg" alt="Cartel del documental con caligrafía china roja y nubes decorativas" loading="lazy"><span class="badge badge-roja"> Destacada</span></div><h3>A Bite of China (<span lang="zh">舌尖上的中国</span>)</h3><p class="meta">2012 · Documental gastronómico</p><p>Documental de la televisión china CCTV sobre los ingredientes, las técnicas y las personas detrás de la comida regional.</p></div>
+<div class="card-destacada"><div class="card-img"><img src="images/raise-the-red-lantern.jpg" alt="Mujer con vestido blanco bordado de cuello alto, con tocados de ópera al fondo" loading="lazy"><span class="badge badge-dorada"> Premiadas</span></div><h3>Raise the Red Lantern (<span lang="zh">大红灯笼高高挂</span>)</h3><p class="meta">1991 · Película · Drama histórico</p><p>Película de Zhang Yimou ambientada en los años veinte: en una mansión, un ritual de farolillos rojos define el favor del señor entre sus esposas.</p></div>
+</div>
+</section>
+
+<section class="articulos"> <h2>Últimos artículos</h2> <article class="fila-articulo"><div class="articulo-img"><img src="images/yanxi-palace.jpg" alt="Figura con túnica azul en un patio nevado de palacio, entre dos guardias" loading="lazy"></div><div><h3>Cómo el vestuario Qing cuenta la historia</h3><p class="meta">C-Drama · 12 ago 2026</p><p>Un repaso al color y la jerarquía en el vestuario imperial de la dinastía Qing visto en pantalla.</p></div></article>
+<article class="fila-articulo"><div class="articulo-img"><img src="images/doubanjiang.jpg" alt="Pasta roja de chile y habas en un plato blanco" loading="lazy"></div><div><h3>Doubanjiang: la pasta que define el sabor Sichuan</h3><p class="meta">Gastronomía · 8 ago 2026</p><p>Qué es la pasta de habas fermentadas con chile, cómo se fermenta durante meses y por qué es la base de platos como el mapo tofu.</p></div></article>
+<article class="fila-articulo"><div class="articulo-img"><img src="images/ciudad-prohibida.jpg" alt="Edificios de la Ciudad Prohibida vistos desde lo alto" loading="lazy"></div><div><h3>Restauración en la Ciudad Prohibida: conservar para enseñar</h3><p class="meta">Arquitectura · 2 ago 2026</p><p>Cómo se conserva un palacio de más de 600 años y por qué restaurarlo también es una forma de enseñar historia.</p></div></article>
+</section>
+
+<section class="newsletter" id="newsletter">
+  <h2>Recibe nuevas fichas, recetas y artículos cada quince días</h2>
+  <form>
+    <label for="email-news" class="sr-only">Correo electrónico</label>
+    <input type="email" id="email-news" name="email" placeholder="tu@correo.com" required>
+    <button type="submit">Suscribirme</button>
+  </form>
+</section>
+
+</main>
+<footer>
+  <div class="footer-col">
+    <h3>Esencia de China</h3>
+    <p>Sitio educativo bilingüe sobre C-drama, gastronomía y arquitectura de China.</p>
+  </div>
+  <div class="footer-col">
+    <h4>Explorar</h4>
+    <a href="cdrama.html">C-Drama</a>
+    <a href="gastronomia.html">Gastronomía</a>
+    <a href="arquitectura.html">Arquitectura</a>
+  </div>
+  <div class="footer-col">
+    <h4>Sitio</h4>
+    <a href="sobre.html">Sobre el proyecto</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="creditos.html">Créditos de imágenes</a>
+  </div>
+  <div class="footer-col">
+   <h4>Novedades</h4>
+    <a href="index.html#newsletter">Newsletter</a>
+  </div>
+  <p class="copyright">© 2026 Esencia de China — proyecto educativo.</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

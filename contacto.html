@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Contacto — Esencia de China</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Esencia de China</h1>
+    <nav aria-label="Principal">
+    <a href="index.html">Home</a>
+    <div class="menu-desplegable">
+        <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-explorar">Explorar ▾</button>
+        <ul class="submenu" id="submenu-explorar">
+            <li><a href="cdrama.html">C-Drama</a></li>
+            <li><a href="gastronomia.html">Gastronomía</a></li>
+            <li><a href="arquitectura.html">Arquitectura</a></li>
+        </ul>
+    </div>
+    <a href="sobre.html">Sobre</a>
+    <a href="contacto.html" aria-current="page">Contacto</a>
+</nav>
+  </header>
+  <main>
+    <p class="breadcrumbs"><a href="index.html">Home</a> / Contacto</p>
+    <section class="hero-compacto">
+      <div>
+        <h2>Contacto</h2>
+        <p class="subtitulo-cn"><span lang="zh">联系我们</span> · escríbenos</p>
+        <p>¿Tienes preguntas, sugerencias o quieres colaborar con Esencia de China? Escríbenos y te responderemos lo antes posible.</p>
+        <form class="form-contacto">
+  <label for="nombre">Nombre</label>
+  <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+  <label for="correo">Correo electrónico</label>
+  <input type="email" id="correo" name="correo" autocomplete="email" required>
+  <label for="mensaje">Mensaje</label>
+  <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+  <button type="submit" class="btn-primario">Enviar mensaje</button>
+</form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-col">
+      <h3>Esencia de China</h3>
+      <p>Sitio educativo bilingüe sobre C-drama, gastronomía y arquitectura de China.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Explorar</h4>
+      <a href="cdrama.html">C-Drama</a>
+      <a href="gastronomia.html">Gastronomía</a>
+      <a href="arquitectura.html">Arquitectura</a>
+    </div>
+    <div class="footer-col">
+      <h4>Sitio</h4>
+      <a href="sobre.html">Sobre el proyecto</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="creditos.html">Créditos de imágenes</a>
+    </div>
+    <div class="footer-col">
+      <h4>Novedades</h4>
+      <a href="index.html#newsletter">Newsletter</a>
+    </div>
+    <p class="copyright">© 2026 Esencia de China — proyecto educativo.</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang ="es">
+<head>
+   <meta charset ="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>C-Drama — Esencia de China</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+   <h1>Esencia de China</h1>
+    <nav aria-label="Principal">
+    <a href="index.html">Home</a>
+    <div class="menu-desplegable">
+        <button type="button" class="menu-boton" aria-expanded="false" aria-controls="submenu-explorar">Explorar ▾</button>
+        <ul class="submenu" id="submenu-explorar">
+            <li><a href="cdrama.html" aria-current="page">C-Drama</a></li>
+            <li><a href="gastronomia.html">Gastronomía</a></li>
+            <li><a href="arquitectura.html">Arquitectura</a></li>
+        </ul>
+    </div>
+    <a href="sobre.html">Sobre</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+    </header>
+      <main>
+<p class="breadcrumbs"><a href="index.html">Home</a> / C-Drama</p> <section class="hero-compacto"> <img src="images/cdrama-poster.jpg" alt="Mujer con ropa blanca tradicional junto a una linterna de papel y ramas de cerezo" class="poster">
+  <div> <h2>C-Drama</h2> <p class="subtitulo-cn"><span lang="zh">影视剧</span> · series y cine chino</p> <p>Series y películas chinas seleccionadas por su valor cultural y su calidad narrativa. Cada ficha explica el contexto histórico y señala dónde verlas con subtítulos.</p> </div> </section> 
+  <section class="filtros" role="group" aria-label="Filtrar series y películas">
+  <button type="button" class="chip chip-activo" data-filtro="todos" aria-pressed="true">Todos</button>
+  <button type="button" class="chip" data-filtro="historico" aria-pressed="false">Histórico</button>
+  <button type="button" class="chip" data-filtro="wuxia" aria-pressed="false">Wuxia / Fantasía</button>
+  <button type="button" class="chip" data-filtro="contemporaneo" aria-pressed="false">Contemporáneo</button>
+  <button type="button" class="chip" data-filtro="premiadas" aria-pressed="false">Premiadas</button>
+  <button type="button" class="chip" data-filtro="subes" aria-pressed="false">Sub. ES</button>
+</section>
+  
+<section class="destacadas"><div class="destacadas-grid">
+<div class="card-destacada" data-categorias="historico subes"><div class="card-img"><img src="images/yanxi-palace.jpg" alt="Patio nevado de un palacio imperial con una figura de túnica azul entre dos guardias" loading="lazy"><span class="badge badge-roja"> Destacada</span></div><h3>Story of Yanxi Palace</h3><p class="meta">2018 · Histórico</p><p>Una joven bordadora entra a la Ciudad Prohibida para descubrir la verdad sobre la muerte de su hermana y se abre camino en la corte del emperador Qianlong.</p><p><span class="badge badge-negra">Sub. ES/EN</span></p><button type="button" class="ficha-btn" data-ficha="ficha-yanxi">Ver ficha</button></div>
+<div class="card-destacada" data-categorias="wuxia subes"><div class="card-img"><img src="images/the-untamed.jpg" alt="Dos personajes con trajes tradicionales, uno vestido de blanco y otro de negro" loading="lazy"><span class="badge badge-azul"> Cultural</span></div><h3>The Untamed</h3><p class="meta">2019 · Wuxia / Fantasía</p><p>Dos cultivadores, uno de ellos revivido años después de su muerte, investigan un misterio ligado a su pasado. Adaptación de la novela Mo Dao Zu Shi.</p><p><span class="badge badge-negra">Sub. ES/EN</span></p><button type="button" class="ficha-btn" data-ficha="ficha-untamed">Ver ficha</button></div>
+<div class="card-destacada" data-categorias="wuxia premiadas subes"><div class="card-img"><img src="images/crouching-tiger.jpg" alt="Personajes de artes marciales con trajes tradicionales sobre un fondo neblinoso" loading="lazy"><span class="badge badge-dorada"> Premiadas</span></div><h3>Crouching Tiger, Hidden Dragon</h3><p class="meta">2000 · Wuxia</p><p>Película de Ang Lee en la China de la dinastía Qing: una espada legendaria, un guerrero veterano y una joven con habilidades marciales secretas. Ganó cuatro premios Óscar.</p><p><span class="badge badge-negra">Sub. ES/EN</span></p><button type="button" class="ficha-btn" data-ficha="ficha-tigre">Ver ficha</button></div>
+</div>
+<p id="sin-resultados" class="sin-resultados" role="status" hidden>Aún no hay contenido en esta categoría.</p>
+
+<dialog id="ficha-yanxi" class="ficha" aria-labelledby="ficha-yanxi-titulo">
+  <div class="ficha-contenido">
+    <button type="button" class="ficha-cerrar" aria-label="Cerrar ficha">✕</button>
+    <h2 id="ficha-yanxi-titulo">Story of Yanxi Palace</h2>
+    <p class="meta">2018 · Drama histórico · 70 episodios</p>
+    <h3>Argumento</h3>
+    <p>Wei Yingluo, una joven que trabaja como bordadora, entra a la Ciudad Prohibida como criada del palacio para investigar la muerte de su hermana mayor. En la corte hace aliados y enemigos, y va ascendiendo dentro del harén imperial.</p>
+    <h3>Contexto histórico</h3>
+    <p>La historia comienza en el sexto año del reinado del emperador Qianlong, durante la dinastía Qing, en la Ciudad Prohibida de Pekín. Muestra la jerarquía del harén imperial (la emperatriz, las consortes y las criadas), el vestuario, los rituales y la arquitectura del palacio.</p>
+    <h3>Dónde verla</h3>
+    <p>Según los catálogos de streaming que consulté, está en iQIYI (iq.com) y en Rakuten Viki, con subtítulos en español, y ha figurado en Prime Video en algunos países. La disponibilidad cambia según el país, así que verifica cuál funciona en el tuyo.</p>
+  </div>
+</dialog>
+
+<dialog id="ficha-untamed" class="ficha" aria-labelledby="ficha-untamed-titulo">
+  <div class="ficha-contenido">
+    <button type="button" class="ficha-cerrar" aria-label="Cerrar ficha">✕</button>
+    <h2 id="ficha-untamed-titulo">The Untamed</h2>
+    <p class="meta">2019 · Wuxia / Fantasía · 50 episodios</p>
+    <h3>Argumento</h3>
+    <p>Wei Wuxian, un cultivador temido por su poder, regresa a la vida años después de su muerte y se reencuentra con Lan Wangji. Juntos investigan una serie de misterios que revelan una conspiración ligada a un trágico suceso del pasado. Es una adaptación de la novela Mo Dao Zu Shi.</p>
+    <h3>Contexto cultural</h3>
+    <p>No se basa en hechos históricos: es una fantasía de "cultivo" ambientada en un mundo de clanes rivales, donde se entrenan las artes marciales y los poderes espirituales. Mezcla el wuxia, el género de la China antigua de guerreros y códigos de honor, con la tradición china del cultivo espiritual.</p>
+    <h3>Dónde verla</h3>
+    <p>Según los catálogos consultados, ha estado en Netflix (con subtítulos en español de Latinoamérica), Rakuten Viki, WeTV y Prime Video. La disponibilidad cambia según el país, así que verifica cuál funciona en el tuyo.</p>
+  </div>
+</dialog>
+
+<dialog id="ficha-tigre" class="ficha" aria-labelledby="ficha-tigre-titulo">
+  <div class="ficha-contenido">
+    <button type="button" class="ficha-cerrar" aria-label="Cerrar ficha">✕</button>
+    <h2 id="ficha-tigre-titulo">Crouching Tiger, Hidden Dragon</h2>
+    <p class="meta">2000 · Película de wuxia · Dirigida por Ang Lee</p>
+    <h3>Argumento</h3>
+    <p>Cuando una joven guerrera roba la legendaria espada de un maestro, el espadachín Li Mu Bai emprende, junto a su amiga de siempre Yu Shu Lien, la búsqueda para recuperarla.</p>
+    <h3>Contexto histórico</h3>
+    <p>Está ambientada en la China imperial de la dinastía Qing y muestra los códigos de honor del mundo de los artistas marciales frente a las normas de una sociedad jerárquica. Está basada en una novela y es un clásico del wuxia. Ganó cuatro premios Óscar, entre ellos el de mejor película de habla no inglesa.</p>
+    <h3>Dónde verla</h3>
+    <p>Ha estado en Netflix (con audio y subtítulos en español de Latinoamérica en algunos países) y se puede alquilar o comprar en Apple TV. La disponibilidad cambia según el país, así que verifica cuál funciona en el tuyo.</p>
+  </div>
+</dialog>
+</section>
+
+<section class="trailer-seccion">
+  <h2>Tráileres</h2>
+  <div class="trailer-grid">
+
+    <div class="trailer-card">
+      <div class="trailer-video">
+        <iframe src="https://www.youtube-nocookie.com/embed/Z4xLnxser7s" title="Tráiler oficial de Story of Yanxi Palace" loading="lazy" allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <h3>Story of Yanxi Palace</h3>
+      <p class="trailer-texto">Tráiler oficial</p>
+    </div>
+
+    <div class="trailer-card">
+      <div class="trailer-video">
+        <iframe src="https://www.youtube-nocookie.com/embed/rAsP69G5rWQ" title="Tráiler oficial de The Untamed" loading="lazy" allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <h3>The Untamed</h3>
+      <p class="trailer-texto">Tráiler oficial</p>
+    </div>
+
+     <div class="trailer-card">
+      <div class="trailer-video">
+        <iframe src="https://www.youtube-nocookie.com/embed/WdhvxJZDqzU" title="Tráiler oficial de Crouching Tiger, Hidden Dragon" loading="lazy" allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <h3>Crouching Tiger, Hidden Dragon</h3>
+      <p class="trailer-texto">Tráiler oficial</p>
+    </div>
+
+  </div>
+</section>
+    </main>
+    
+   <footer>
+  <div class="footer-col">
+    <h3>Esencia de China</h3>
+    <p>Sitio educativo bilingüe sobre C-drama, gastronomía y arquitectura de China.</p>
+  </div>
+  <div class="footer-col">
+    <h4>Explorar</h4>
+    <a href="cdrama.html">C-Drama</a>
+    <a href="gastronomia.html">Gastronomía</a>
+    <a href="arquitectura.html">Arquitectura</a>
+  </div>
+  <div class="footer-col">
+    <h4>Sitio</h4>
+    <a href="sobre.html">Sobre el proyecto</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="creditos.html">Créditos de imágenes</a>
+  </div>
+  <div class="footer-col">
+    <h4>Novedades</h4>
+    <a href="index.html#newsletter">Newsletter</a>
+  </div>
+  <p class="copyright">© 2026 Esencia de China — proyecto educativo.</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
